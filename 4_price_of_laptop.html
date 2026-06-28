@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Laptop Details</h1>
+    <button onclick="originalLaptopDetails()">Show Laptop Details</button>
+    <button onclick="updatedLaptopDetails()">updated Laptop Details</button>
+
+    <p id="originalLaptopDetails">Original Laptop Details</p>
+    
+
+    <p id="updatedLaptopDetails">updated Laptop Details</p>
+
+<script>
+   
+    let laptop = {
+        brand: "Asus",
+        model: "Tuf A15",
+        price: 80000
+    };
+    function originalLaptopDetails() {
+        document.getElementById("originalLaptopDetails").innerHTML =
+         "Brand: " + laptop.brand + "<br>" + "Model: " + laptop.model + "<br>" + "Price: ₹" + laptop.price;
+    }
+   
+    let updatedlaptop = {
+        brand: "Asus",
+        model: "Tuf A15",
+        price: 85000 
+    };
+
+    function updatedLaptopDetails() {
+        document.getElementById("updatedLaptopDetails").innerHTML =
+         "Brand: " + updatedlaptop.brand + "<br>" + "Model: " + updatedlaptop.model + "<br>" + "Price: ₹" + updatedlaptop.price;
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+
+    <h1>Add city to person details</h1>
+
+    <button onclick="originalobject()">Show Person Details</button>
+    <button onclick="displayPersonDetails()">updated show Person Details</button>
+    
+    <p id="originalobject"></p>
+    <hr>
+    <p id="personDetails"></p>
+    </div>
+
+<script>
+
+    let person = {
+        name: "Hrushikesh",
+        age: 20
+    };
+    function originalobject() {
+        document.getElementById("originalobject").innerHTML = "Name: " + person.name + "<br>" + "Age: " + person.age;
+    }
+    
+    person.city = "Kolhapur";
+
+    function displayPersonDetails() {
+        document.getElementById("personDetails").innerHTML =
+         "Name: " + person.name + "<br>" + "Age: " + person.age + "<br>" + "City: " + person.city;
+    }
+</script>
+</body>
+</html>

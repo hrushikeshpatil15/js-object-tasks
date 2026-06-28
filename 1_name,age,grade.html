@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Student Details</h1>
+
+    <button onclick="displayStudentDetails()">Show Student Details</button>
+
+    <p id="studentDetails"></p>
+
+<script> 
+    let student = {
+        name: "Hrushikesh",
+        age: 19,
+        grade: "A"
+    };
+
+    function displayStudentDetails() {
+        document.getElementById("studentDetails").innerHTML =
+         "Name: " + student.name + "<br>" + "Age: " + student.age + "<br>" + "Grade: " + student.grade;
+    }
+
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Highest Score and Student Name</h2>
+
+
+    <p id="students"></p>
+    <hr>
+    <p id="output"></p>
+
+<script>
+    let scores = {
+        Rahul: 85,
+        rohit: 92,
+        Amit: 78,
+        Shubham: 95,
+        piyush: 88
+    };
+    document.getElementById("students").innerHTML = "Rahul: " + scores.Rahul + "<br>" + "rohit: " + scores.rohit + "<br>" + "Amit: " + scores.Amit + "<br>" + "Shubham: " + scores.Shubham + "<br>" + "piyush: " + scores.piyush;
+
+    let highestScore = 0;
+    let topStudent = "";
+
+    for (let student in scores) {
+        if (scores[student] > highestScore) {
+            highestScore = scores[student];
+            topStudent = student;
+        }
+    }
+
+    document.getElementById("output").innerHTML =
+        "Top Student: " + topStudent + "<br>" +
+        "Highest Score: " + highestScore;
+</script>
+</body>
+</html>

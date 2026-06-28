@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Car Details</h1>
+
+    <button onclick="displayCarDetails()">Show Car Details</button>
+
+    <p id="carDetails"></p>
+<script>
+    
+    let car = {
+        brand: "Toyota",
+        model: "Fortuner",
+        year: 2024
+    };
+
+    function displayCarDetails() {
+        document.getElementById("carDetails").innerHTML =
+         "Brand: " + car.brand + "<br>" + "Model: " + car.model + "<br>" + "Year: " + car.year;
+    }
+
+    
+</script>
+
+</body>
+</html>

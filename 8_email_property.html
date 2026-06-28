@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Check if Email Property Exists</h1>
+
+    <p id="displayUserDetails"></p>
+    <hr>
+    <p id="output"></p>
+
+<script>
+    let user = { 
+        name: "Hrushikesh",
+        age: 19,
+        city: "kolhapur",
+        email: "patilhrushikesh707@gmail.com",
+    };
+    document.getElementById("displayUserDetails").innerHTML =
+        "Name: " + user.name + "<br>" + "Age: " + user.age + "<br>" + "City: " + user.city + "<br>" + "Email: " + user.email;   
+
+
+    if ("email" in user) {
+        document.getElementById("output").innerHTML = "Email property exists.";
+    } else {
+        document.getElementById("output").innerHTML = "Email property does not exist.";
+    }
+</script>
+
+</body>
+</html>

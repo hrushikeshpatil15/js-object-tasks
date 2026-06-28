@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Employee Details</h1>
+    <button onclick="displayEmployeeDetails()">Show Employee Details</button>
+
+
+    <p id="employees"></p>
+    <hr>
+    <p id="employeeDetails"></p>
+
+    </div>
+
+<script>
+    
+    let employee = {
+        name: "virat",
+        age: 30,
+        salary: 50000,
+    };
+    document.getElementById("employees").innerHTML = "Name: " + employee.name + "<br>" + "Age: " + employee.age + "<br>" + "Salary: " + employee.salary;
+
+
+    delete employee.salary;
+
+    function displayEmployeeDetails() {
+        document.getElementById("employeeDetails").innerHTML =
+         "Name: " + employee.name + "<br>" + "Age: " + employee.age;
+    }
+    
+</script>
+</body>
+</html>

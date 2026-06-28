@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Mobile Object Key-Value Pairs</h1>
+
+    <p id="output"></p>
+
+<script>
+    let mobile = {
+        brand: "Google",
+        model: "Pixel 10 pro",
+        color: "Black",
+        price: 100000
+    };
+
+    let result = "";
+
+    for (let key in mobile) {
+        result += key + " : " + mobile[key] + "<br>";
+         }
+
+    document.getElementById("output").innerHTML = result;
+</script>
+</body>
+</html>

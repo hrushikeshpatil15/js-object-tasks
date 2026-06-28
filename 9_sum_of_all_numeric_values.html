@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Sum of All Numeric Values in a Marks Object</h1>
+
+    <p id="subjects"></p>
+    <hr>
+    <p id="output"></p>
+
+<script>
+    let marks = {
+        Maths: 85,
+        Science: 90,
+        English: 78,
+        History: 88
+    };
+    document.getElementById("subjects").innerHTML ="maths: " + marks.Maths + "<br>" + "science: " + marks.Science + "<br>" + "english: " + marks.English + "<br>" + "history: " + marks.History + "<br>";
+
+    let sum = 0;
+
+    for (let subject in marks) {
+        sum += marks[subject];
+    }
+    
+    document.getElementById("output").innerHTML =
+    "Total Marks = " + sum;
+</script>
+
+</body>
+</html>
